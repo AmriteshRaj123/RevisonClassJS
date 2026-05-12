@@ -1,0 +1,11 @@
+//console.log("" ? "Yes" : "No");
+// console.log(null ? "Yes" : "No");
+// console.log(0 == false);
+// console.log(0 === false);
+// console.log("" == false);
+// console.log("" === false);
+console.log(null == undefined);
+console.log(null === undefined);
+console.log(NaN == NaN);
+console.log(Boolean("Hello"));
+console.log(Boolean(0));
